@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+Music_YT/
+links.txt
+.pytest_cache/
+.venv/
